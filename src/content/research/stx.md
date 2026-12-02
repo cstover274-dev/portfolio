@@ -659,9 +659,7 @@ if semis lag the S&P 500 and the hyperscalers hold their 2027 capex flat
 or cut it. I'm wrong if semis make new highs and capex guides rise
 again. Either way, my Seagate call runs 24-36 months and rests on the
 2028 pricing reset, not on three months of trading. The whole market is
-priced for it, too. US stock market value is about 225% of GDP, against
-an average of about 88% since 1970 and above the roughly 175% peak of
-the dot-com bubble. That doesn't tell me when a selloff comes. The
+priced for it, too. US stock market value is about 240% of GDP, the highest it has ever been, according to The Motley Fool in September 2026. That’s against an average of about 88% since 1970 and well above the roughly 200% it reached in the dot-com bubble, a level Buffett called “playing with fire.” That doesn't tell me when a selloff comes. The
 indicator first passed 230% in late 2024 and the market kept rising for
 two more years. But it tells me how little room there is if AI earnings
 disappoint.
