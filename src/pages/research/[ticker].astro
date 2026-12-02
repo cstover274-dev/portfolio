@@ -1,0 +1,84 @@
+---
+// A write-up on a company I don't own.
+import Base from '../../layouts/Base.astro';
+import { href, fmtDate, usd } from '../../lib/site.js';
+import { otherResearch } from '../../lib/research.js';
+
+export function getStaticPaths() {
+  return otherResearch.map((w) => ({ params: { ticker: w.ticker.toLowerCase() }, props: { w } }));
+}
+
+const { w } = Astro.props;
+const body = (await w.body()).trim();
+const range = w.valueRange;
+const at = w.priceAtResearch;
+const signed = (n) => (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(0) + '%';
+const money = (v) => '$' + (Number.isInteger(v) ? v : v.toFixed(2));
+const fromResearch = (v) => (at?.price ? signed((v / at.price - 1) * 100) : '');
+const statusLabel = { passed: 'Passed', watching: 'Watching' };
+const hasView = w.market || w.think || w.rightWhen || w.wrongIf;
+const log = w.log ?? [];
+---
+<Base title={`${w.name} (${w.ticker})`} description={w.reason} section="research">
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href('/research/')}>Research</a> <span class="muted">/ {w.name}</span></nav>
+
+  <section class="holding-head">
+    <div class="line">
+      <h1>{w.name}</h1>
+      <span>{w.ticker} · {w.exchange}{w.sector ? ` · ${w.sector}` : ''}</span>
+      <span class={`tag ${w.status}`}>{statusLabel[w.status] ?? w.status}</span>
+      <span class="tag passed">Not in the portfolio</span>
+    </div>
+    <p>{w.researchAsOf ? `Research and prices as of ${w.researchAsOf} unless noted. ` : ''}{w.published ? `Published ${fmtDate(w.published)}. ` : ''}Not edited since; changes appear in the update log.</p>
+  </section>
+
+  <section class="section split" style="gap: 40px">
+    <div style="flex-basis: 340px">
+      <p class="eyebrow">At a glance</p>
+      <dl class="glance">
+        {w.rating && <div><dt>My rating</dt><dd><strong>{w.rating}</strong></dd></div>}
+        {at?.price && <div><dt>Price at research ({fmtDate(at.date)})</dt><dd>{usd(at.price)}</dd></div>}
+        {range && <div><dt>Value range: bear / base / bull</dt><dd><strong>{[range.bear, range.base, range.bull].map(money).join(' / ')}</strong></dd></div>}
+        {range && at?.price && <div><dt>Base and bear vs that price</dt><dd>{fromResearch(range.base)} / {fromResearch(range.bear)}</dd></div>}
+        {(w.facts ?? []).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+        <div><dt>Position</dt><dd>None</dd></div>
+      </dl>
+    </div>
+    <div style="flex-basis: 480px">
+      {w.points?.length > 1 ? (
+        <>
+          <p class="eyebrow">The call in {w.points.length} points</p>
+          <ol class="points">{w.points.map((pt) => <li>{pt}</li>)}</ol>
+        </>
+      ) : (
+        <>
+          <p class="eyebrow">The short version</p>
+          <p class="short">{w.points?.[0] ?? w.reason}</p>
+        </>
+      )}
+    </div>
+  </section>
+
+  {hasView && (
+    <section class="section">
+      <h2>Where I differ from the market</h2>
+      <dl class="view">
+        {w.market && <div><dt>Market thinks</dt><dd>{w.market}</dd></div>}
+        {w.think && <div><dt>I think</dt><dd>{w.think}</dd></div>}
+        {w.rightWhen && <div><dt>Right when</dt><dd>{w.rightWhen}</dd></div>}
+        {w.wrongIf && <div><dt>Wrong if</dt><dd>{w.wrongIf}</dd></div>}
+      </dl>
+    </section>
+  )}
+
+  {body && <section class="section"><h2>Full write-up</h2><div class="prose" set:html={body} /></section>}
+
+  <section class="section" style="padding-bottom: 0">
+    <h2 style="font-size: 22px; margin-bottom: 12px">Update log</h2>
+    {log.length ? (
+      <ul class="dated">
+        {log.map((e) => <li><time datetime={e.date}>{fmtDate(e.date)}</time><span class="what">{e.note}</span></li>)}
+      </ul>
+    ) : <p class="small">No updates yet.</p>}
+  </section>
+</Base>

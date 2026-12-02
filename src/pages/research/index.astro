@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { href, fmtDate } from '../../lib/site.js';
 import { getPortfolio } from '../../lib/portfolio.js';
-import { writeupFor } from '../../lib/research.js';
+import { writeupFor, otherResearch } from '../../lib/research.js';
 import research from '../../data/research.json';
 
 const p = getPortfolio();
@@ -18,8 +18,18 @@ const owned = p.rows.map((r) => {
     date: full ? (wu.published ? fmtDate(wu.published) : '') : `${fmtDate(wu.thesisDate)} · full write-up ${wu.fullDue}`,
   };
 });
+const others = otherResearch.map((w) => ({
+  name: w.name, ticker: w.ticker, status: w.status, group: w.group ?? 'other', legLabel: w.sector ?? '',
+  link: href(`/research/${w.ticker.toLowerCase()}/`),
+  research: w.rating ? `Full write-up · ${w.rating}` : 'Full write-up',
+  note: w.reason,
+  date: w.published ? fmtDate(w.published) : '',
+}));
 const passed = research.passed.map((x) => ({ ...x, status: 'passed', research: x.reason }));
-const rows = [...owned, ...passed];
+const rows = [...owned, ...others, ...passed];
+const groupOf = (r) => r.group ?? sector[r.leg] ?? 'other';
+const has = (status) => rows.some((r) => r.status === status);
+const hasOther = rows.some((r) => groupOf(r) === 'other');
 const statusLabel = { owned: 'Owned', watching: 'Watching', passed: 'Passed' };
 ---
 <Base title="Research library" section="research">
@@ -31,24 +41,26 @@ const statusLabel = { owned: 'Owned', watching: 'Watching', passed: 'Passed' };
   <div class="filters" role="group" aria-label="Filter the list">
     <button type="button" data-filter="all" aria-pressed="true">All</button>
     <button type="button" data-filter="owned" aria-pressed="false">Owned</button>
+    {has('watching') && <button type="button" data-filter="watching" aria-pressed="false">Watching</button>}
     <button type="button" data-filter="passed" aria-pressed="false">Passed</button>
     <button type="button" data-filter="energy" aria-pressed="false">Energy</button>
     <button type="button" data-filter="aero" aria-pressed="false">Aerospace and defense</button>
     <button type="button" data-filter="software" aria-pressed="false">Defense software</button>
+    {hasOther && <button type="button" data-filter="other" aria-pressed="false">Outside the mandate</button>}
   </div>
 
   <div class="table-scroll">
     <table style="min-width: 860px">
       <thead>
-        <tr><th scope="col">Company</th><th scope="col">Leg</th><th scope="col">Status</th><th scope="col">Research</th><th scope="col">Date</th></tr>
+        <tr><th scope="col">Company</th><th scope="col">Leg or sector</th><th scope="col">Status</th><th scope="col">Research</th><th scope="col">Date</th></tr>
       </thead>
       <tbody>
         {rows.map((r) => (
-          <tr data-tags={`${r.status} ${sector[r.leg]}`}>
+          <tr data-tags={`${r.status} ${groupOf(r)}`}>
             <td>{r.link ? <a class="name" href={r.link}>{r.name}</a> : <strong>{r.name}</strong>} <span class="muted">{r.ticker}</span></td>
-            <td>{p.legName(r.leg)}</td>
+            <td>{r.leg ? p.legName(r.leg) : r.legLabel}</td>
             <td><span class={`tag ${r.status}`}>{statusLabel[r.status]}</span></td>
-            <td>{r.link ? <a href={r.link}>{r.research}</a> : r.research}</td>
+            <td>{r.link ? <a href={r.link}>{r.research}</a> : r.research}{r.note && <div class="small" style="margin-top: 4px">{r.note}</div>}</td>
             <td>{r.date}</td>
           </tr>
         ))}
