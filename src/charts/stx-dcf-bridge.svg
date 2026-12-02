@@ -1,0 +1,45 @@
+<svg class="chart" viewBox="0 0 760 340" role="img" aria-label="From discounted cash flows to a value of 368.78 dollars a share, and a 208.60 dollar premium to the 577.38 dollar price" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">The market pays $209 a share above my value</text>
+<text x="0.0" y="38.0" text-anchor="start">$ per share. Present values from an exit-multiple DCF, 10x normalized EBITDA, 12.3% WACC.</text>
+<line class="axis" x1="48" y1="284.0" x2="744" y2="284.0"/>
+<text x="40.0" y="288.0" text-anchor="end">$0</text>
+<line class="grid" x1="48" y1="227.0" x2="744" y2="227.0"/>
+<text x="40.0" y="231.0" text-anchor="end">$150</text>
+<line class="grid" x1="48" y1="170.0" x2="744" y2="170.0"/>
+<text x="40.0" y="174.0" text-anchor="end">$300</text>
+<line class="grid" x1="48" y1="113.0" x2="744" y2="113.0"/>
+<text x="40.0" y="117.0" text-anchor="end">$450</text>
+<line class="grid" x1="48" y1="56.0" x2="744" y2="56.0"/>
+<text x="40.0" y="60.0" text-anchor="end">$600</text>
+<path d="M62.5,284.0 L62.5,226.4 Q62.5,224.4 64.5,224.4 L118.5,224.4 Q120.5,224.4 120.5,226.4 L120.5,284.0 Z" fill="#0A9480"><title>Cash flows: +156.96</title></path>
+<text x="91.5" y="216.4" text-anchor="middle" class="v">+$157</text>
+<line class="axis" x1="120.5" y1="224.4" x2="149.5" y2="224.4"/>
+<text x="91.5" y="306.0" text-anchor="middle" class="cat">Cash flows</text>
+<path d="M149.5,224.4 L149.5,142.3 Q149.5,140.3 151.5,140.3 L205.5,140.3 Q207.5,140.3 207.5,142.3 L207.5,224.4 Z" fill="#0A9480"><title>Terminal value: +221.11</title></path>
+<text x="178.5" y="132.3" text-anchor="middle" class="v">+$221</text>
+<line class="axis" x1="207.5" y1="140.3" x2="236.5" y2="140.3"/>
+<text x="178.5" y="306.0" text-anchor="middle" class="cat">Terminal value</text>
+<path d="M236.5,140.3 L236.5,138.9 Q236.5,137.5 237.9,137.5 L293.1,137.5 Q294.5,137.5 294.5,138.9 L294.5,140.3 Z" fill="#0A9480"><title>Cash: +7.34</title></path>
+<text x="265.5" y="129.5" text-anchor="middle" class="v">+$7</text>
+<line class="axis" x1="294.5" y1="137.5" x2="323.5" y2="137.5"/>
+<text x="265.5" y="306.0" text-anchor="middle" class="cat">Cash</text>
+<path d="M323.5,137.5 L323.5,141.4 Q323.5,143.4 325.5,143.4 L379.5,143.4 Q381.5,143.4 381.5,141.4 L381.5,137.5 Z" fill="#B8780A"><title>Debt: -15.37</title></path>
+<text x="352.5" y="159.4" text-anchor="middle" class="v">−$15</text>
+<line class="axis" x1="381.5" y1="143.4" x2="410.5" y2="143.4"/>
+<text x="352.5" y="306.0" text-anchor="middle" class="cat">Debt</text>
+<path d="M410.5,143.4 L410.5,143.6 Q410.5,143.9 410.7,143.9 L468.3,143.9 Q468.5,143.9 468.5,143.6 L468.5,143.4 Z" fill="#B8780A"><title>Leases: -1.26</title></path>
+<text x="439.5" y="159.9" text-anchor="middle" class="v">−$1</text>
+<line class="axis" x1="468.5" y1="143.9" x2="497.5" y2="143.9"/>
+<text x="439.5" y="306.0" text-anchor="middle" class="cat">Leases</text>
+<path d="M497.5,284.0 L497.5,147.9 Q497.5,143.9 501.5,143.9 L551.5,143.9 Q555.5,143.9 555.5,147.9 L555.5,284.0 Z" fill="#2B63A8"><title>My value: $368.78</title></path>
+<text x="526.5" y="135.9" text-anchor="middle" class="v">$369</text>
+<line class="axis" x1="555.5" y1="143.9" x2="584.5" y2="143.9"/>
+<text x="526.5" y="306.0" text-anchor="middle" class="cat">My value</text>
+<path d="M584.5,143.9 L584.5,66.6 Q584.5,64.6 586.5,64.6 L640.5,64.6 Q642.5,64.6 642.5,66.6 L642.5,143.9 Z" fill="#B5532E"><title>Premium: +208.60</title></path>
+<text x="613.5" y="56.6" text-anchor="middle" class="v">+$209</text>
+<line class="axis" x1="642.5" y1="64.6" x2="671.5" y2="64.6"/>
+<text x="613.5" y="306.0" text-anchor="middle" class="cat">Premium</text>
+<path d="M671.5,284.0 L671.5,68.6 Q671.5,64.6 675.5,64.6 L725.5,64.6 Q729.5,64.6 729.5,68.6 L729.5,284.0 Z" fill="#15191E"><title>Dec 2 price: $577.38</title></path>
+<text x="700.5" y="56.6" text-anchor="middle" class="v">$577</text>
+<text x="700.5" y="306.0" text-anchor="middle" class="cat">Dec 2 price</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg class="chart" viewBox="0 0 760 360" role="img" aria-label="Value ranges by method against the 577.38 dollar Dec 2 close" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Only the exit Bull case and the Street clear today’s price</text>
+<text x="0.0" y="38.0" text-anchor="start">$ per share, low to high by method. Line: $577.38, the Dec 2 close.</text>
+<line class="grid" x1="150.0" y1="56" x2="150.0" y2="296"/>
+<text x="150.0" y="314.0" text-anchor="middle">$0</text>
+<line class="grid" x1="298.5" y1="56" x2="298.5" y2="296"/>
+<text x="298.5" y="314.0" text-anchor="middle">$400</text>
+<line class="grid" x1="447.0" y1="56" x2="447.0" y2="296"/>
+<text x="447.0" y="314.0" text-anchor="middle">$800</text>
+<line class="grid" x1="595.5" y1="56" x2="595.5" y2="296"/>
+<text x="595.5" y="314.0" text-anchor="middle">$1,200</text>
+<line class="grid" x1="744.0" y1="56" x2="744.0" y2="296"/>
+<text x="744.0" y="314.0" text-anchor="middle">$1,600</text>
+<line x1="364.4" y1="50" x2="364.4" y2="296" stroke="#B5532E" stroke-width="2"/>
+<text x="140.0" y="81.0" text-anchor="end" class="cat">DCF, AI bust</text>
+<rect x="197.4" y="66" width="6.0" height="20" rx="3" fill="#B5532E"><title>DCF, AI bust: $128 to $144</title></rect>
+<text x="211.4" y="81.0" text-anchor="start" class="v halo">$128 to $144</text>
+<text x="140.0" y="121.0" text-anchor="end" class="cat">DCF, Gordon check</text>
+<rect x="210.3" y="106" width="138.1" height="20" rx="3" fill="#2B63A8"><title>DCF, Gordon check: $162 to $535</title></rect>
+<text x="356.5" y="121.0" text-anchor="start" class="v halo">$162 to $535</text>
+<text x="140.0" y="161.0" text-anchor="end" class="cat">DCF, 10x exit</text>
+<rect x="222.7" y="146" width="167.3" height="20" rx="3" fill="#2B63A8"><title>DCF, 10x exit: $196 to $647</title></rect>
+<text x="398.1" y="161.0" text-anchor="start" class="v halo">$196 to $647</text>
+<text x="140.0" y="201.0" text-anchor="end" class="cat">Peer multiples</text>
+<rect x="199.1" y="186" width="122.4" height="20" rx="3" fill="#0A9480"><title>Peer multiples: $132 to $462</title></rect>
+<text x="329.5" y="201.0" text-anchor="start" class="v halo">$132 to $462</text>
+<text x="140.0" y="241.0" text-anchor="end" class="cat">Street targets</text>
+<rect x="409.9" y="226" width="329.7" height="20" rx="3" fill="#8A929C"><title>Street targets: $700 to $1,588</title></rect>
+<text x="401.9" y="241.0" text-anchor="end" class="v halo">$700 to $1,588</text>
+<text x="140.0" y="281.0" text-anchor="end" class="cat">52-week range</text>
+<rect x="243.0" y="266" width="332.1" height="20" rx="3" fill="#8A929C"><title>52-week range: $251 to $1,145</title></rect>
+<text x="583.1" y="281.0" text-anchor="start" class="v halo">$251 to $1,145</text>
+</svg>

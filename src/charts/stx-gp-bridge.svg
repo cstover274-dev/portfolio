@@ -1,0 +1,41 @@
+<svg class="chart" viewBox="0 0 760 330" role="img" aria-label="Gross profit bridge from 5.6 billion dollars in FY2026 to 11.6 billion in FY2027, with 4.3 billion from price per exabyte" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">About 70% of this year’s gross profit growth is price</text>
+<text x="0.0" y="38.0" text-anchor="start">Gross profit, $ millions, FY2026 to FY2027E (my base case)</text>
+<line class="axis" x1="64" y1="284.0" x2="744" y2="284.0"/>
+<text x="56.0" y="288.0" text-anchor="end">$0</text>
+<line class="grid" x1="64" y1="227.0" x2="744" y2="227.0"/>
+<text x="56.0" y="231.0" text-anchor="end">$3,000</text>
+<line class="grid" x1="64" y1="170.0" x2="744" y2="170.0"/>
+<text x="56.0" y="174.0" text-anchor="end">$6,000</text>
+<line class="grid" x1="64" y1="113.0" x2="744" y2="113.0"/>
+<text x="56.0" y="117.0" text-anchor="end">$9,000</text>
+<line class="grid" x1="64" y1="56.0" x2="744" y2="56.0"/>
+<text x="56.0" y="60.0" text-anchor="end">$12,000</text>
+<path d="M80.6,284.0 L80.6,182.4 Q80.6,178.4 84.6,178.4 L140.6,178.4 Q144.6,178.4 144.6,182.4 L144.6,284.0 Z" fill="#2B63A8"><title>FY2026: $5,559M</title></path>
+<text x="112.6" y="170.4" text-anchor="middle" class="v">$5,559M</text>
+<line class="axis" x1="144.6" y1="178.4" x2="177.7" y2="178.4"/>
+<text x="112.6" y="308.0" text-anchor="middle" class="cat">FY2026</text>
+<path d="M177.7,178.4 L177.7,158.6 Q177.7,156.6 179.7,156.6 L239.7,156.6 Q241.7,156.6 241.7,158.6 L241.7,178.4 Z" fill="#0A9480"><title>Volume: +$1,148M</title></path>
+<text x="209.7" y="148.6" text-anchor="middle" class="v">+$1,148M</text>
+<line class="axis" x1="241.7" y1="156.6" x2="274.9" y2="156.6"/>
+<text x="209.7" y="308.0" text-anchor="middle" class="cat">Volume</text>
+<path d="M274.9,156.6 L274.9,77.3 Q274.9,75.3 276.9,75.3 L336.9,75.3 Q338.9,75.3 338.9,77.3 L338.9,156.6 Z" fill="#B8780A"><title>Price per EB: +$4,275M</title></path>
+<text x="306.9" y="67.3" text-anchor="middle" class="v">+$4,275M</text>
+<line class="axis" x1="338.9" y1="75.3" x2="372.0" y2="75.3"/>
+<text x="306.9" y="308.0" text-anchor="middle" class="cat">Price per EB</text>
+<path d="M372.0,75.3 L372.0,71.2 Q372.0,69.2 374.0,69.2 L434.0,69.2 Q436.0,69.2 436.0,71.2 L436.0,75.3 Z" fill="#0A9480"><title>Cost per EB: +$324M</title></path>
+<text x="404.0" y="61.2" text-anchor="middle" class="v">+$324M</text>
+<line class="axis" x1="436.0" y1="69.2" x2="469.1" y2="69.2"/>
+<text x="404.0" y="308.0" text-anchor="middle" class="cat">Cost per EB</text>
+<path d="M469.1,69.2 L469.1,65.7 Q469.1,63.7 471.1,63.7 L531.1,63.7 Q533.1,63.7 533.1,65.7 L533.1,69.2 Z" fill="#0A9480"><title>Edge IoT: +$291M</title></path>
+<text x="501.1" y="55.7" text-anchor="middle" class="v">+$291M</text>
+<line class="axis" x1="533.1" y1="63.7" x2="566.3" y2="63.7"/>
+<text x="501.1" y="308.0" text-anchor="middle" class="cat">Edge IoT</text>
+<path d="M566.3,63.7 L566.3,63.6 Q566.3,63.6 566.3,63.6 L630.3,63.6 Q630.3,63.6 630.3,63.6 L630.3,63.7 Z" fill="#0A9480"><title>Other: +$3M</title></path>
+<text x="598.3" y="55.6" text-anchor="middle" class="v">+$3M</text>
+<line class="axis" x1="630.3" y1="63.6" x2="663.4" y2="63.6"/>
+<text x="598.3" y="308.0" text-anchor="middle" class="cat">Other</text>
+<path d="M663.4,284.0 L663.4,67.6 Q663.4,63.6 667.4,63.6 L723.4,63.6 Q727.4,63.6 727.4,67.6 L727.4,284.0 Z" fill="#2B63A8"><title>FY2027E: $11,600M</title></path>
+<text x="695.4" y="55.6" text-anchor="middle" class="v">$11,600M</text>
+<text x="695.4" y="308.0" text-anchor="middle" class="cat">FY2027E</text>
+</svg>

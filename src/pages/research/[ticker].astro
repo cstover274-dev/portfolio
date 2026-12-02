@@ -12,9 +12,11 @@ const { w } = Astro.props;
 const body = (await w.body()).trim();
 const range = w.valueRange;
 const at = w.priceAtResearch;
+const pub = w.pricePublished;
+const ref = pub ?? at;
 const signed = (n) => (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(0) + '%';
 const money = (v) => '$' + (Number.isInteger(v) ? v : v.toFixed(2));
-const fromResearch = (v) => (at?.price ? signed((v / at.price - 1) * 100) : '');
+const fromRef = (v) => (ref?.price ? signed((v / ref.price - 1) * 100) : '');
 const statusLabel = { passed: 'Passed', watching: 'Watching' };
 const hasView = w.market || w.think || w.rightWhen || w.wrongIf;
 const log = w.log ?? [];
@@ -29,7 +31,7 @@ const log = w.log ?? [];
       <span class={`tag ${w.status}`}>{statusLabel[w.status] ?? w.status}</span>
       <span class="tag passed">Not in the portfolio</span>
     </div>
-    <p>{w.researchAsOf ? `Research and prices as of ${w.researchAsOf} unless noted. ` : ''}{w.published ? `Published ${fmtDate(w.published)}. ` : ''}Not edited since; changes appear in the update log.</p>
+    <p>{w.asOfNote ? `${w.asOfNote} ` : w.researchAsOf ? `Research and prices as of ${w.researchAsOf} unless noted. ` : ''}{w.published ? `Published ${fmtDate(w.published)}. ` : ''}Not edited since; changes appear in the update log.</p>
   </section>
 
   <section class="section split" style="gap: 40px">
@@ -37,11 +39,12 @@ const log = w.log ?? [];
       <p class="eyebrow">At a glance</p>
       <dl class="glance">
         {w.rating && <div><dt>My rating</dt><dd><strong>{w.rating}</strong></dd></div>}
-        {at?.price && <div><dt>Price at research ({fmtDate(at.date)})</dt><dd>{usd(at.price)}</dd></div>}
+        {at?.price && <div><dt>Price at research ({fmtDate(at.date)}{at.label ? `, ${at.label}` : ''})</dt><dd>{usd(at.price)}</dd></div>}
+        {pub?.price && <div><dt>Price at publication ({fmtDate(pub.date)} close)</dt><dd>{usd(pub.price)}</dd></div>}
         {range && <div><dt>Value range: bear / base / bull</dt><dd><strong>{[range.bear, range.base, range.bull].map(money).join(' / ')}</strong></dd></div>}
-        {range && at?.price && <div><dt>Base and bear vs that price</dt><dd>{fromResearch(range.base)} / {fromResearch(range.bear)}</dd></div>}
+        {range && ref?.price && <div><dt>Base and bear vs the {fmtDate(ref.date)} price</dt><dd>{fromRef(range.base)} / {fromRef(range.bear)}</dd></div>}
         {(w.facts ?? []).map((f) => <div><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
-        <div><dt>Position</dt><dd>None</dd></div>
+        <div><dt>Position</dt><dd>{w.position ?? 'None'}</dd></div>
       </dl>
     </div>
     <div style="flex-basis: 480px">

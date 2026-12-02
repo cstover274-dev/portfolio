@@ -1,0 +1,22 @@
+<svg class="chart" viewBox="0 0 760 220" role="img" aria-label="Data center share of revenue: 75% in FY2025, 80% in FY2026, 81% in Q1 FY2027" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Data centers are now 81% of revenue</text>
+<rect x="0" y="37" width="10" height="10" rx="2" fill="#2B63A8"/>
+<text x="16.0" y="46.0" text-anchor="start">Data center</text>
+<rect x="115.0" y="37" width="10" height="10" rx="2" fill="#B8780A"/>
+<text x="131.0" y="46.0" text-anchor="start">Edge IoT</text>
+<text x="86.0" y="84.0" text-anchor="end" class="cat">FY2025</text>
+<rect x="96" y="64" width="485.0" height="28" rx="3" fill="#2B63A8"><title>FY2025: data center 75%</title></rect>
+<rect x="583.0" y="64" width="161.0" height="28" rx="3" fill="#B8780A"><title>FY2025: Edge IoT 25%</title></rect>
+<text x="106" y="83" style="fill: #fff; font-weight: 600">75%</text>
+<text x="734" y="83" text-anchor="end" style="fill: #fff; font-weight: 600">25%</text>
+<text x="86.0" y="128.0" text-anchor="end" class="cat">FY2026</text>
+<rect x="96" y="108" width="517.4" height="28" rx="3" fill="#2B63A8"><title>FY2026: data center 80%</title></rect>
+<rect x="615.4" y="108" width="128.6" height="28" rx="3" fill="#B8780A"><title>FY2026: Edge IoT 20%</title></rect>
+<text x="106" y="127" style="fill: #fff; font-weight: 600">80%</text>
+<text x="734" y="127" text-anchor="end" style="fill: #fff; font-weight: 600">20%</text>
+<text x="86.0" y="172.0" text-anchor="end" class="cat">Q1 FY2027</text>
+<rect x="96" y="152" width="523.9" height="28" rx="3" fill="#2B63A8"><title>Q1 FY2027: data center 81%</title></rect>
+<rect x="621.9" y="152" width="122.1" height="28" rx="3" fill="#B8780A"><title>Q1 FY2027: Edge IoT 19%</title></rect>
+<text x="106" y="171" style="fill: #fff; font-weight: 600">81%</text>
+<text x="734" y="171" text-anchor="end" style="fill: #fff; font-weight: 600">19%</text>
+</svg>
