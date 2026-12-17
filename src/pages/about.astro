@@ -8,7 +8,7 @@ const { contact } = site;
 <Base title="About" section="about">
   <section class="page-head">
     <h1>About</h1>
-    <p>This is a personal project. I share my research and am open to feedback. If you think I’ve missed something or got a number wrong, I’d like to hear it.</p>
+    <p>This is a personal project. I share my research and trade notes and am open to feedback. If you think I’ve missed something or got a number wrong, I’d like to hear it.</p>
     <p style="font-size: 16px"><a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={contact.linkedin}>LinkedIn</a></p>
   </section>
 
@@ -19,6 +19,16 @@ const { contact } = site;
       <li>Published research isn’t rewritten. Later changes go in the report’s update log.</li>
       <li>Each report says whether I own the stock.</li>
       <li>When a company I cover reports results, the date is on the <a href={href('/schedule/')}>schedule</a>.</li>
+    </ul>
+  </section>
+
+  <section class="section" style="padding-bottom: 0">
+    <h2>How the trade notes work</h2>
+    <ul class="plain-list">
+      <li>Each trade is written up at entry: the setup, where I’d be wrong and the plan.</li>
+      <li>Each one is labeled as a real account or a simulated one, such as a CME Institute trading challenge.</li>
+      <li>When a trade closes, I add the result per contract and what I’d do differently. Losing trades stay up too.</li>
+      <li>Results are shown per contract and in R (the reward measured against the risk), never as account totals.</li>
     </ul>
   </section>
 </Base>

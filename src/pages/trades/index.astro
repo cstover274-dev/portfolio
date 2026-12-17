@@ -1,0 +1,40 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href, fmtDate } from '../../lib/site.js';
+import { trades, statusTag, planLine, signedPts, signedR, dollars } from '../../lib/trades.js';
+---
+<Base title="Trade notes" description="Options and futures trades written up at entry, with the setup, the risk and the result." section="trades">
+  <section class="page-head">
+    <h1>Trade notes</h1>
+    <p>Options and futures trades, written up at entry: the setup, where I’d be wrong and the plan. Each one is labeled as a real account or a simulated one. When a trade closes I add the result per contract and what I’d do differently, losers included.</p>
+  </section>
+
+  <section class="section" style="padding-bottom: 0">
+    <h2>Trades</h2>
+    <ul class="reports">
+      {trades.map((t) => {
+        const s = statusTag(t);
+        return (
+          <li>
+            <a class="report" href={href(`/trades/${t.slug}/`)}>
+              <span class="report-meta">
+                <span>{t.market} · {t.instrument}</span>
+                <span>Written <time datetime={t.written}>{fmtDate(t.written)}</time></span>
+              </span>
+              <span class="report-title">{t.title}</span>
+              <span class="report-tags">
+                <span class={`tag ${t.account === 'real' ? 'real' : 'sim'}`}>{t.accountLabel}</span>
+                <span class={`tag ${s.cls}`}>{s.label}</span>
+              </span>
+              <span class="report-plan">
+                {planLine(t)}
+                {t.result && ` · result ${signedPts(t.result.pts)} points (${signedR(t.result.r)}), ${dollars(t.result.usd)} per contract`}
+              </span>
+              <span class="report-summary">{t.summary}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</Base>

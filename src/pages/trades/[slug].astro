@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import { href, fmtDate } from '../../lib/site.js';
+import { trades, statusTag, price, dollars, signedPts, signedR } from '../../lib/trades.js';
+
+export function getStaticPaths() {
+  return trades.map((t) => ({ params: { slug: t.slug }, props: { t } }));
+}
+
+const { t } = Astro.props;
+const body = (await t.body()).trim();
+const s = statusTag(t);
+const log = t.log ?? [];
+---
+<Base title={t.title} description={t.summary} section="trades">
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href('/trades/')}>Trades</a> <span class="muted">/ {t.title}</span></nav>
+
+  <section class="holding-head">
+    <div class="line">
+      <h1>{t.title}</h1>
+      <span>{t.instrument}</span>
+      <span class="tags">
+        <span class={`tag ${t.account === 'real' ? 'real' : 'sim'}`}>{t.accountLabel}</span>
+        <span class={`tag ${s.cls}`}>{s.label}</span>
+      </span>
+    </div>
+    <p>Written {fmtDate(t.written)}{t.writtenNote ? `, ${t.writtenNote}` : ''}. {t.result ? 'The result section was added after the close; the rest is unchanged.' : 'The result will be added when the trade closes.'} Changes appear in the log.</p>
+  </section>
+
+  <section class="section split" style="gap: 40px">
+    <div style="flex-basis: 340px">
+      <p class="eyebrow">The plan</p>
+      <dl class="glance">
+        <div><dt>Account</dt><dd><strong>{t.accountLabel}</strong>{t.accountNote ? `, ${t.accountNote}` : ''}</dd></div>
+        <div><dt>Contract</dt><dd>{t.contractSpec}</dd></div>
+        <div><dt>Direction</dt><dd>{t.direction}</dd></div>
+        <div><dt>Entry ({fmtDate(t.entry.date)})</dt><dd>{price(t.entry.price)}{t.entry.fill && t.entry.fill !== t.entry.price ? `, filled ${price(t.entry.fill)}` : ''}</dd></div>
+        <div><dt>Stop</dt><dd>{price(t.stop)}{t.stopMoved ? `, moved to ${price(t.stopMoved.price)} on ${fmtDate(t.stopMoved.date).replace(/, \d{4}$/, '')}` : ''}</dd></div>
+        <div><dt>Target</dt><dd>{price(t.target)}</dd></div>
+        <div><dt>Planned risk per contract</dt><dd>{price(t.riskPts)} points, {dollars(t.riskPts * t.perPoint)}</dd></div>
+        <div><dt>Planned reward per contract</dt><dd>{price(t.rewardPts)} points, {dollars(t.rewardPts * t.perPoint)}</dd></div>
+        <div><dt>Planned reward to risk</dt><dd><strong>{t.rr.toFixed(1)} to 1</strong></dd></div>
+        {t.riskPctAccount && <div><dt>Account at risk</dt><dd>{t.riskPctAccount}%</dd></div>}
+        {t.exit?.price && <div><dt>Exit ({fmtDate(t.exit.date)})</dt><dd>{price(t.exit.price)}</dd></div>}
+        {t.held && <div><dt>Time held</dt><dd>{t.held}</dd></div>}
+        {t.result ? (
+          <div><dt>Result</dt><dd><strong>{signedPts(t.result.pts)} points, {signedR(t.result.r)}</strong>, {dollars(t.result.usd)} per contract</dd></div>
+        ) : (
+          <div><dt>Result</dt><dd>Open</dd></div>
+        )}
+      </dl>
+    </div>
+    <div style="flex-basis: 480px">
+      <p class="eyebrow">The short version</p>
+      <p class="short">{t.summary}</p>
+      <dl class="view" style="margin-top: 20px">
+        {t.wrongIf && <div><dt>Wrong if</dt><dd>{t.wrongIf}</dd></div>}
+        {t.exitPlan && <div><dt>Exit plan</dt><dd>{t.exitPlan}</dd></div>}
+        {t.result && t.resultNote && <div><dt>What happened</dt><dd>{t.resultNote}</dd></div>}
+      </dl>
+    </div>
+  </section>
+
+  {body && <section class="section"><h2>Full write-up</h2><div class="prose" set:html={body} /></section>}
+
+  <section class="section" style="padding-bottom: 0">
+    <h2 style="font-size: 22px; margin-bottom: 12px">Log</h2>
+    <ul class="dated">
+      {log.map((e) => <li><time datetime={e.date}>{fmtDate(e.date)}</time><span class="what">{e.note}</span></li>)}
+    </ul>
+  </section>
+</Base>

@@ -7,10 +7,11 @@ const { title, description, section } = Astro.props;
 const { contact } = site;
 const nav = [
   { id: 'research', label: 'Research', path: '/' },
+  { id: 'trades', label: 'Trades', path: '/trades/' },
   { id: 'schedule', label: 'Schedule', path: '/schedule/' },
   { id: 'about', label: 'About', path: '/about/' },
 ];
-const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity research';
+const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Research and trade notes';
 ---
 <!doctype html>
 <html lang="en">
@@ -18,7 +19,7 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
-    <meta name="description" content={description ?? 'Equity research reports by Collin Stover.'} />
+    <meta name="description" content={description ?? 'Equity research reports and trade notes by Collin Stover.'} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
@@ -28,7 +29,7 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
       <div class="wrap">
         <a class="brand" href={href('/')}>
           <strong>Collin Stover</strong>
-          <span>Equity research</span>
+          <span>Research and trade notes</span>
         </a>
         <nav class="site-nav" aria-label="Main">
           {nav.map((n) => (
@@ -44,7 +45,7 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
 
     <footer class="site-footer">
       <div class="wrap">
-        <p>Personal research, shared for educational purposes. Nothing here is investment advice. Each report says whether I own the stock.</p>
+        <p>Personal research, shared for educational purposes. Nothing here is investment advice. Each report says whether I own the stock, and each trade says whether it was in a real or simulated account.</p>
         <p><a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={contact.linkedin}>LinkedIn</a></p>
       </div>
     </footer>

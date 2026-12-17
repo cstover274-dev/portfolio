@@ -189,3 +189,13 @@ ol.points { margin: 0; padding-left: 20px; font-family: var(--serif); font-size:
 .plain-list { margin: 0; padding-left: 20px; max-width: 760px; font-size: 16px; line-height: 1.6; color: var(--body); }
 .plain-list li { margin-bottom: 8px; }
 .page-head p + p { margin-top: 12px; }
+
+/* Trade notes */
+.tag.sim { background: #fbf1de; color: #8a5a00; }
+.tag.real { background: #e7ecf3; color: var(--navy); }
+.tag.open { background: var(--soft); color: #3d444c; }
+.tag.win { background: #e3f1e8; color: #1e5e3a; }
+.tag.loss { background: #fbe7e1; color: #8c2f1b; }
+.report-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.report-plan { display: block; margin-top: 8px; font-size: 15px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.holding-head .tags { display: inline-flex; flex-wrap: wrap; gap: 6px; }

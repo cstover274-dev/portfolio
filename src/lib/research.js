@@ -5,11 +5,12 @@ const files = import.meta.glob('../content/research/*.md', { eager: true });
 // Figures are SVG files in src/charts. A line like [[chart:aar-selloff]] in a report places one.
 const charts = import.meta.glob('../charts/*.svg', { query: '?raw', import: 'default', eager: true });
 const chart = (name) => charts[`../charts/${name}.svg`] ?? '';
+export const withCharts = (html) =>
+  html.replace(/<p>\[\[chart:([\w-]+)\]\]<\/p>/g, (_, name) => `<figure>${chart(name)}</figure>`);
 
 const load = (f) => ({
   ...f.frontmatter,
-  body: async () =>
-    (await f.compiledContent()).replace(/<p>\[\[chart:([\w-]+)\]\]<\/p>/g, (_, name) => `<figure>${chart(name)}</figure>`),
+  body: async () => withCharts(await f.compiledContent()),
 });
 
 // Newest first.
