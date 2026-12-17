@@ -3,8 +3,6 @@ ticker: STX
 name: "Seagate Technology"
 exchange: Nasdaq
 sector: "Data storage"
-group: other
-status: passed
 rating: "Underweight, target $370"
 reason: "Margins nearly doubled and the price treats them as permanent, but the contracts lock volume, not price, and 2028 pricing is set as supply catches up."
 published: "2026-12-02"
@@ -12,7 +10,7 @@ asOfNote: "Research and model as of Nov 18, 2026; prices as of the Dec 2, 2026 c
 priceAtResearch: { date: "2026-11-18", price: 503.50, label: "model price, intraday" }
 pricePublished: { date: "2026-12-02", price: 577.38 }
 valueRange: { bear: 196, base: 370, bull: 647 }
-position: "One Dec 17, 2027 $400 put, bought Nov 17, 2026 (personal, outside the portfolio)"
+position: "I hold a put position in STX (Dec 17, 2027 expiry, $400 strike)."
 points:
   - "Seagate’s gross margin has gone from 18.7% (Mar-23) to 57.8% (Sep-26) as AI and cloud demand left hard drives sold out through 2027."
   - "The stock ran to $1,145 and has fallen 50%, but still trades at 12.3x forward earnings that sit at a record."
@@ -39,8 +37,6 @@ log:
     note: "Published at $577.38. Prices updated; model unchanged."
   - date: "2026-11-18"
     note: "Research and model date, $503.50."
-  - date: "2026-11-17"
-    note: "Bought one Dec 17, 2027 $400 put at $91.80."
 ---
 
 Seagate's margins have nearly doubled in two years, and the market is
@@ -624,14 +620,14 @@ bearish.
 The street's mean target of \$1,044.83 is the extreme, but my model
 can't reach it on the exit method even at a 0% discount rate.
 
-**Position:** I own one \$400 put that expires Dec 17, 2027. I won't buy
+**Position:** I hold the \$400 put that expires Dec 17, 2027. I won't buy
 the stock above my \$370 value.
 
 **Where I'd buy:** Below \$370 the stock is cheap on my base case, but
 I'd wait for CY2028 pricing to show up in results before buying, because
 the pricing round is the whole question.
 
-**Options expression:** I own one Dec 17, 2027 \$400 put, bought November 17, 2026 for \$91.80 a share. It breaks even at \$308.20, below my \$370 value, so the put is a bet on my bear case, not my base case. At \$370 it loses about \$61.80 a share, and at my \$196 bear value it makes about \$112.20 a share. Max loss is the premium. The risk
+**Options expression:** I hold the Dec 17, 2027 \$400 put, bought November 17, 2026 for \$91.80 a share. It breaks even at \$308.20, below my \$370 value, so the put is a bet on my bear case, not my base case. At \$370 it loses about \$61.80 a share, and at my \$196 bear value it makes about \$112.20 a share. Max loss is the premium. The risk
 is timing: the put expires before 2028 pricing shows up in reported
 results, so it needs the market to react to the pricing terms Seagate
 gives on its 2027 calls. Other bears are positioned nearby: the Jan 2028
@@ -664,8 +660,7 @@ indicator first passed 230% in late 2024 and the market kept rising for
 two more years. But it tells me how little room there is if AI earnings
 disappoint.
 
-*This is my personal research, not investment advice. I own an STX put
-option, bought November 17, 2026, and may buy or sell without notice.
+*This is my personal research, not investment advice. I hold a put position in STX, bought November 17, 2026, and may buy or sell without notice.
 Views are my own, not my employer's. Figures come from STX SEC filings
 and earnings calls, TrendForce, Koyfin, Webull, Finviz, TIKR and my own
 model, and estimates may prove wrong.*

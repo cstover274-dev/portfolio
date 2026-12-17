@@ -1,0 +1,34 @@
+Each report is one Markdown file in this folder, named after the ticker (hubb.md).
+It gets its own page at /research/<ticker>/ and appears on the home page list.
+
+Settings at the top of the file:
+
+---
+ticker: HUBB
+name: "Hubbell"
+exchange: NYSE
+sector: "Grid equipment"
+rating: "Hold, value $000"
+reason: "One line for the home page list."
+published: "2027-01-15"
+researchAsOf: "Jan 10, 2027"                 # or asOfNote: "full sentence about dates"
+priceAtResearch: { date: "2027-01-10", price: 0 }
+pricePublished: { date: "2027-01-15", price: 0 }   # optional
+valueRange: { bear: 0, base: 0, bull: 0 }          # optional
+position: "I own HUBB shares."                    # or "None". Never how much.
+points:                                            # summary bullets
+  - "..."
+facts:                                             # optional extra rows in the At a glance box
+  - label: "..."
+    value: "..."
+market: "..."                                      # the four variant-view lines
+think: "..."
+rightWhen: "..."
+wrongIf: "..."
+nextUpdate: "..."                                  # optional
+log:
+  - date: "2027-01-15"
+    note: "Published."
+---
+
+The report text follows, in Markdown. A line like [[chart:hubb-margins]] places a chart from src/charts.

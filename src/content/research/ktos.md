@@ -1,10 +1,15 @@
 ---
 ticker: KTOS
-status: full            # full or preliminary
-stance: "Hold, value $27.60"
+name: "Kratos Defense"
+exchange: Nasdaq
+sector: "Defense"
+rating: "Hold, value $27.60"
 published: "2026-11-17"
 researchAsOf: "Nov 13, 2026"
-summary: "Kratos is building real capacity, but at 21.8x 2027 EBITDA the stock still prices in peer margins it has never earned."
+priceAtResearch: { date: "2026-11-13", price: 33.91 }
+pricePublished: { date: "2026-11-17", price: 31.06 }
+position: "I own KTOS shares."
+reason: "Kratos is building real capacity, but at 21.8x 2027 EBITDA the stock still prices in peer margins it has never earned."
 points:
   - "Kratos grew Q3 revenue 35.7% to $471.8M (23.2% organic), holds a record $2.65B backlog and guides 2027 revenue to $2.1-2.2B."
   - "The stock has fallen 75% from $134.00 to $33.91 while the defense ETF fell 16%, after a rally in which market value rose about fifteenfold and EBITDA about doubled."
@@ -26,7 +31,6 @@ think: "The market is half right. The demand and the backlog are real, but at 21
 rightWhen: "2027 guidance puts the adjusted EBITDA margin at or below 11%, free cash flow stays negative, and unbilled receivables stay at 90 days of revenue or more."
 wrongIf: "The 2027 margin is guided to 12% or better with a path higher, free cash flow turns positive in 2027, or Unmanned gross margin tops 22%. I’d sell if Kratos cuts 2027 guidance or sells more stock before free cash flow turns positive."
 nextUpdate: "Next update within a week of Q4 results and 2027 guidance, expected in late February 2027."
-files: {}
 log:
   - date: "2026-11-17"
     note: "Full write-up published, at $31.06. Rating: Hold, value $27.60."
@@ -34,12 +38,6 @@ log:
     note: "Research date, $33.91."
   - date: "2026-11-11"
     note: "Preliminary thesis published: “Kratos does not need to win every airframe contract. The majority of its business is in engines, satcom, and ground control systems sold to other companies’ drones and missiles, with Valkyrie representing additional upside.” The full research kept the view on demand but changed the rating to Hold on valuation."
-  - date: "2026-10-19"
-    note: "Bought back 86 shares at $39.17."
-  - date: "2025-09-29"
-    note: "Sold 86 shares at $92.75, kept 5."
-  - date: "2025-04-30"
-    note: "Bought 91 shares at $33.92 and began research."
 ---
 
 Kratos Defense & Security Solutions (KTOS) hit an all-time stock high of
@@ -48,8 +46,7 @@ The market is half right when valuing KTOS. It is right about the demand
 and the huge backlog it has acquired; it is also fixing a bottleneck the
 whole industry faces. For decades, two companies made nearly all US
 solid rocket motors. Kratos is among the new entrants trying to change
-that. Where the market is wrong is the price of \$33.91 a share. In my personal portfolio I own 91 shares. My
-valuation has the company sitting at \$27.60 a share, and I am firm on a
+that. Where the market is wrong is the price of \$33.91 a share. I own KTOS shares. My valuation has the company sitting at \$27.60 a share, and I am firm on a
 Hold rating.
 
 ## The Rally and the Fall
@@ -554,17 +551,14 @@ that, raise my value or make me sell.*
 what the market pays today. The cash flow row shows what the business
 supports if that multiple isn’t there at the end.*
 
-## Worst Case and Position Plan
+## Worst Case and Sell Triggers
 
 **Worst case:** About \$6 a share, the net cash alone, 82% below
 \$33.91.
 
-**Portfolio impact**: at a 7% weight, the worst case costs about 5.7% of
-the portfolio.
 
-**Size**: 12% is the maximum, and I’d only add toward it if an upgrade
-signal fires. I start at 7% because Kratos still has a lot to prove, and
-I don’t want too much of the portfolio riding on it.
+
+
 
 **Sell trigger**: I’d sell if Kratos cuts its 2027 guidance or sells
 more stock before free cash flow turns positive. A falling price alone
@@ -572,9 +566,6 @@ isn’t a reason to sell. Below my \$27.60 value the stock would be cheap
 on my numbers, and I’d look at adding unless one of those triggers had
 fired.
 
-*This is my personal research, not investment advice. I own KTOS, first
-bought April 30, 2025, and may buy or sell without notice. Views are my
+*This is my personal research, not investment advice. I own KTOS shares and may buy or sell without notice. Views are my
 own, not my employer’s. Figures come from KTOS SEC filings and releases,
-Finviz & TIKR, and my own model, and estimates may prove wrong.* *My
-most recent shares cost \$39.17, above both today’s price and my \$27.60
-value. My rating is based on value, not on what I paid.*
+Finviz & TIKR, and my own model, and estimates may prove wrong.* *My rating is based on value, not on what I paid.*

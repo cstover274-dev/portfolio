@@ -175,3 +175,17 @@ ol.points { margin: 0; padding-left: 20px; font-family: var(--serif); font-size:
   h1 { font-size: 32px; }
   .facts dd { font-size: 26px; }
 }
+
+/* Report list on the home page */
+.reports { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 16px; max-width: 860px; }
+.report { display: block; padding: 20px 24px; border: 1px solid var(--rule); border-radius: 4px; color: var(--ink); text-decoration: none; }
+.report:hover { border-color: #aeb6c0; }
+.report:hover .report-title { color: var(--link); }
+.report-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 16px; font-size: 13px; color: var(--muted); }
+.report-title { display: block; margin-top: 6px; font-family: var(--serif); font-size: 24px; font-weight: 600; }
+.report-rating { display: block; margin-top: 8px; font-size: 15px; font-weight: 500; }
+.report-summary { display: block; margin-top: 8px; font-size: 16px; line-height: 1.55; color: var(--body); max-width: 720px; }
+.tag.rating { background: #e7ecf3; color: var(--navy); }
+.plain-list { margin: 0; padding-left: 20px; max-width: 760px; font-size: 16px; line-height: 1.6; color: var(--body); }
+.plain-list li { margin-bottom: 8px; }
+.page-head p + p { margin-top: 12px; }

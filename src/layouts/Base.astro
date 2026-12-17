@@ -1,17 +1,16 @@
 ---
 import '../styles/global.css';
-import { href, fmtDate } from '../lib/site.js';
-import { getPortfolio } from '../lib/portfolio.js';
+import { href } from '../lib/site.js';
+import site from '../data/site.json';
 
 const { title, description, section } = Astro.props;
-const { asOf, contact } = getPortfolio();
+const { contact } = site;
 const nav = [
-  { id: 'portfolio', label: 'Portfolio', path: '/' },
-  { id: 'research', label: 'Research', path: '/research/' },
-  { id: 'mandate', label: 'Mandate', path: '/mandate/' },
+  { id: 'research', label: 'Research', path: '/' },
   { id: 'schedule', label: 'Schedule', path: '/schedule/' },
+  { id: 'about', label: 'About', path: '/about/' },
 ];
-const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity research portfolio';
+const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity research';
 ---
 <!doctype html>
 <html lang="en">
@@ -19,7 +18,7 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
-    <meta name="description" content={description ?? 'A real-money, long-only equity portfolio and the research behind every holding.'} />
+    <meta name="description" content={description ?? 'Equity research reports by Collin Stover.'} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet" />
@@ -29,7 +28,7 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
       <div class="wrap">
         <a class="brand" href={href('/')}>
           <strong>Collin Stover</strong>
-          <span>Equity research portfolio</span>
+          <span>Equity research</span>
         </a>
         <nav class="site-nav" aria-label="Main">
           {nav.map((n) => (
@@ -45,11 +44,8 @@ const pageTitle = title ? `${title} | Collin Stover` : 'Collin Stover | Equity r
 
     <footer class="site-footer">
       <div class="wrap">
-        <p>Personal portfolio shared for educational purposes. Nothing here is investment advice. I own the portfolio holdings discussed. Companies marked “Not in the portfolio” aren’t held in it, and any personal position in them is listed on their page.</p>
-        <p>
-          <a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={contact.linkedin}>LinkedIn</a><br />
-          Prices as of close, {fmtDate(asOf)}
-        </p>
+        <p>Personal research, shared for educational purposes. Nothing here is investment advice. Each report says whether I own the stock.</p>
+        <p><a href={`mailto:${contact.email}`}>{contact.email}</a> · <a href={contact.linkedin}>LinkedIn</a></p>
       </div>
     </footer>
   </body>

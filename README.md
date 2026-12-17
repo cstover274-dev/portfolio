@@ -1,18 +1,17 @@
-# Portfolio
+# Equity research
 
-The code and research behind my equity portfolio site: a real-money, long-only portfolio, with a written thesis for every holding.
+The code and reports behind collinstover.com: long-form equity research on public companies.
 
 ## How it's organized
 
-- `src/content/holdings/` has one text file per holding. The thesis, the "right when" and "wrong if" signals and the update log all live there.
-- `src/data/portfolio.json` lists the holdings, the target allocation and the benchmarks. Positions are stored as scaled units, so the site shows weights and returns but no dollar amounts.
-- `src/data/prices.json` holds the latest closing prices, and `src/data/history.json` the daily performance history. `scripts/update_prices.mjs` refreshes both each morning.
+- `src/content/research/` has one Markdown file per report. `HOW-TO-ADD-A-REPORT.txt` in that folder lists the settings each file needs.
+- `src/charts/` has the figures used in reports, drawn by the scripts in `scripts/`.
+- `src/data/schedule.json` lists when the covered companies report results.
 - `src/pages/` has the page templates.
-- `src/charts/` has the figures used in write-ups, drawn by the scripts in `scripts/`.
 
-## Editing a write-up
+## Adding a report
 
-Open the holding's file in `src/content/holdings/`, change the text between the quotes, and save. Published research isn't rewritten after the fact. Changes go in the `log` list with a date.
+Add a Markdown file to `src/content/research/` and push to main. The site rebuilds on its own.
 
 ## Running it locally
 

@@ -1,10 +1,14 @@
 ---
 ticker: AIR
-status: full            # full or preliminary
-stance: "Buy, 12-month target $157"
+name: "AAR Corp"
+exchange: NYSE
+sector: "Aerospace aftermarket"
+rating: "Buy, 12-month target $157"
 published: "2026-11-11"
 researchAsOf: "Oct 26, 2026"
-summary: "AAR paid a full price for MRO Holdings, but the market still values the combined company like the old AAR."
+priceAtResearch: { date: "2026-10-26", price: 97.34 }
+position: "I own AIR shares."
+reason: "AAR paid a full price for MRO Holdings, but the market still values the combined company like the old AAR."
 points:
   - "AAR’s 65% purchase of MRO nearly triples its airframe repair capacity and lifts its combined EBITDA margin from about 12% to 16% before synergies."
   - "Most of AIR’s 2026 slide was sector-wide. The deal itself cost about 7-10%, roughly $340-470M, a fair haircut for a deal AAR paid full price for."
@@ -24,12 +28,11 @@ think: "The market is half right. AAR paid a full price, but it still values the
 rightWhen: "The combined EBITDA margin is near 16% in the first two quarters after closing, AAR converts more than 40% of EBITDA to cash, and net leverage is below 3.0x by fiscal 2029."
 wrongIf: "Cash conversion stays near 28% through fiscal 2027 (trim), MRO’s margin falls below 24% (sell), or leverage isn’t on track for 3.0x by fiscal 2029 (review the position)."
 nextUpdate: "Next update expected within a week of the fiscal Q2 earnings report, due in late December or early January."
-files: {}               # report: /files/aar-report.pdf, model: /files/aar-model.xlsx, article: https://...
 log:
   - date: "2026-11-11"
-    note: "Published. Tracking starts at the Nov 11 close of $114.17."
+    note: "Published."
   - date: "2026-10-26"
-    note: "Bought AIR at $97.50 and began research."
+    note: "Research date, $97.34."
 ---
 
 AAR Corporation (AIR) fell 7.2% the day it detailed its plan to buy 65%
@@ -40,8 +43,7 @@ through fiscal 2030, even with the synergies. Where the market is wrong
 is the multiple. It still values the combined company like the old AAR,
 even though the deal nearly triples AAR’s airframe capacity and lifts
 margins toward peers that trade at almost twice its multiple. That
-re-rating, not a cheap deal, is why my 12-month target is about \$157. I
-bought shares at about \$97.50 on Oct 26, when I started this research.
+re-rating, not a cheap deal, is why my 12-month target is about \$157. I own AIR shares.
 
 MRO Holdings is an airframe heavy maintenance company with five sites in
 El Salvador, Mexico, Colombia, Florida, and North Carolina. It expects
@@ -462,9 +464,9 @@ synergies would be worth about \$119 a share, 22% upside, and with no
 synergies about \$99, still slightly above the Oct 26 price. In my bear
 case, where growth slows to 5%, MRO’s margin falls to 24%, only 60% of
 synergies arrive and capex rises, the same method I use for my target
-gives about \$78, 20% below where I bought. Valued on cash flow alone
+gives about \$78, 20% below the Oct 26 price. Valued on cash flow alone
 with 2% long-term growth, it’s about \$48. Against my base case, that’s
-about 61% upside versus 20% downside from my entry. I rate AIR a Buy
+about 61% upside versus 20% downside from the Oct 26 price. I rate AIR a Buy
 with a 12-month target of \$157. The table below shows value per share
 on today’s EBITDA across multiples and synergy outcomes.
 
@@ -713,7 +715,7 @@ Wrong if: conversion stays near 28% through fiscal 2027 (trim); MRO’s
 margin falls below 24% (sell); leverage isn’t on track for 3.0x by
 fiscal 2029 (review the position).
 
-Leg fit: AIR is the commercial aftermarket leg’s only holding. Older
+Demand driver: older
 fleets flying longer drive demand for heavy maintenance and used parts,
 which is most of what AAR and MRO sell. Commercial customers were 72% of
 AAR’s fiscal 2026 sales, and about 79% after adding MRO, whose customers
@@ -737,23 +739,16 @@ are mostly U.S. airlines.
 *Each value averages a multiple-based 12-month target and a DCF rolled
 forward one year, the same method as the base-case target.*
 
-## Worst Case and Position Plan
+## Worst Case and Sell Triggers
 
 **Worst case**: growth slows to 5%, MRO’s margin falls to 24%, only 60%
 of synergies arrive, and the stock is valued on cash flow alone with 2%
 long-term growth: about \$48 a share, 58% below the Nov 10 close of \$115.61.
 
-**Portfolio impact**: at a 10% weight, the worst case costs about 6% of
-the portfolio.
 
-**Size**: 10%, the maximum at purchase and the whole commercial
-aftermarket leg.
 
-**Sell triggers**: a “wrong if” signal is met, the price passes \$157
-with nothing left in the thesis, or the position grows past the 15% hard
-cap.
+**Sell triggers**: a “wrong if” signal is met, or the price passes \$157 with nothing left in the thesis.
 
-*This is my personal research, not investment advice. I own AIR, bought
-Oct 26, 2026, and may buy or sell without notice. Views are my own, not
+*This is my personal research, not investment advice. I own AIR shares and may buy or sell without notice. Views are my own, not
 my employer’s. Figures come from AAR’s SEC filings and releases, Finviz,
 and my own model, and estimates may prove wrong.*

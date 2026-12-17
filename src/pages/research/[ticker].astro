@@ -1,11 +1,10 @@
 ---
-// A write-up on a company I don't own.
 import Base from '../../layouts/Base.astro';
 import { href, fmtDate, usd } from '../../lib/site.js';
-import { otherResearch } from '../../lib/research.js';
+import { reports, ratingWord } from '../../lib/research.js';
 
 export function getStaticPaths() {
-  return otherResearch.map((w) => ({ params: { ticker: w.ticker.toLowerCase() }, props: { w } }));
+  return reports.map((w) => ({ params: { ticker: w.ticker.toLowerCase() }, props: { w } }));
 }
 
 const { w } = Astro.props;
@@ -14,22 +13,20 @@ const range = w.valueRange;
 const at = w.priceAtResearch;
 const pub = w.pricePublished;
 const ref = pub ?? at;
-const signed = (n) => (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(0) + '%';
+const signed = (n) => (n >= 0 ? '+' : '\u2212') + Math.abs(n).toFixed(0) + '%';
 const money = (v) => '$' + (Number.isInteger(v) ? v : v.toFixed(2));
 const fromRef = (v) => (ref?.price ? signed((v / ref.price - 1) * 100) : '');
-const statusLabel = { passed: 'Passed', watching: 'Watching' };
 const hasView = w.market || w.think || w.rightWhen || w.wrongIf;
 const log = w.log ?? [];
 ---
 <Base title={`${w.name} (${w.ticker})`} description={w.reason} section="research">
-  <nav class="crumb" aria-label="Breadcrumb"><a href={href('/research/')}>Research</a> <span class="muted">/ {w.name}</span></nav>
+  <nav class="crumb" aria-label="Breadcrumb"><a href={href('/')}>Research</a> <span class="muted">/ {w.name}</span></nav>
 
   <section class="holding-head">
     <div class="line">
       <h1>{w.name}</h1>
       <span>{w.ticker} · {w.exchange}{w.sector ? ` · ${w.sector}` : ''}</span>
-      <span class={`tag ${w.status}`}>{statusLabel[w.status] ?? w.status}</span>
-      <span class="tag passed">Not in the portfolio</span>
+      <span class="tag rating">{ratingWord(w.rating)}</span>
     </div>
     <p>{w.asOfNote ? `${w.asOfNote} ` : w.researchAsOf ? `Research and prices as of ${w.researchAsOf} unless noted. ` : ''}{w.published ? `Published ${fmtDate(w.published)}. ` : ''}Not edited since; changes appear in the update log.</p>
   </section>
@@ -74,10 +71,11 @@ const log = w.log ?? [];
     </section>
   )}
 
-  {body && <section class="section"><h2>Full write-up</h2><div class="prose" set:html={body} /></section>}
+  {body && <section class="section"><h2>Full report</h2><div class="prose" set:html={body} /></section>}
 
   <section class="section" style="padding-bottom: 0">
     <h2 style="font-size: 22px; margin-bottom: 12px">Update log</h2>
+    {w.nextUpdate && <p class="small" style="margin-bottom: 8px">{w.nextUpdate}</p>}
     {log.length ? (
       <ul class="dated">
         {log.map((e) => <li><time datetime={e.date}>{fmtDate(e.date)}</time><span class="what">{e.note}</span></li>)}
