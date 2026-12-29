@@ -5,7 +5,7 @@ exchange: Nasdaq
 sector: "Defense"
 rating: "Underperform, value $28.40"
 published: "2026-11-17"
-updated: "2026-12-18"
+updated: "2026-12-28"
 researchAsOf: "Dec 16, 2026"
 priceAtResearch: { date: "2026-12-16", price: 31.53 }
 position: "I own KTOS shares."
@@ -41,7 +41,7 @@ nextUpdate: "Next update within a week of Q4 results and 2027 guidance, expected
 versions:
   - { path: "2026-11-17", label: "Nov 17, 2026 (Hold, value $27.60)" }
 log:
-  - date: "2026-12-18"
+  - date: "2026-12-28"
     note: "Revised report published. Rating changed from Hold (value $27.60) to Underperform (value $28.40), with prices as of Dec 16 and a new two-year view. The Nov 17 version is kept below."
   - date: "2026-12-16"
     note: "Research date for the revision, $31.53."
