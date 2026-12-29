@@ -1,0 +1,62 @@
+<svg class="chart" viewBox="0 0 760 360" role="img" aria-label="Revenue by segment, FY2025 to FY2032: Utility, Electrical excluding data centers, and data centers, stacked" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Figure 2: Revenue by segment</text>
+<rect x="0" y="37" width="10" height="10" rx="2" fill="#2B63A8"/>
+<text x="16.0" y="46.0" text-anchor="start">Utility Solutions</text>
+<rect x="157.0" y="37" width="10" height="10" rx="2" fill="#0A9480"/>
+<text x="173.0" y="46.0" text-anchor="start">Electrical, excluding data centers</text>
+<rect x="433.0" y="37" width="10" height="10" rx="2" fill="#B8780A"/>
+<text x="449.0" y="46.0" text-anchor="start">Data centers</text>
+<line class="axis" x1="60" y1="318.0" x2="750" y2="318.0"/>
+<text x="52.0" y="322.0" text-anchor="end">0</text>
+<line class="grid" x1="60" y1="273.6" x2="750" y2="273.6"/>
+<text x="52.0" y="277.6" text-anchor="end">2,000</text>
+<line class="grid" x1="60" y1="229.3" x2="750" y2="229.3"/>
+<text x="52.0" y="233.3" text-anchor="end">4,000</text>
+<line class="grid" x1="60" y1="184.9" x2="750" y2="184.9"/>
+<text x="52.0" y="188.9" text-anchor="end">6,000</text>
+<line class="grid" x1="60" y1="140.5" x2="750" y2="140.5"/>
+<text x="52.0" y="144.5" text-anchor="end">8,000</text>
+<line class="grid" x1="60" y1="96.2" x2="750" y2="96.2"/>
+<text x="52.0" y="100.2" text-anchor="end">10,000</text>
+<text x="52.0" y="62.0" text-anchor="end">$M</text>
+<rect x="78.1" y="237.5" width="50" height="80.5" fill="#2B63A8"><title>FY2025A Utility Solutions: $3,672M</title></rect>
+<rect x="78.1" y="194.2" width="50" height="41.4" fill="#0A9480"><title>FY2025A Electrical, excluding data centers: $1,955M</title></rect>
+<path d="M78.1,192.2 L78.1,190.3 Q78.1,188.4 80.0,188.4 L126.2,188.4 Q128.1,188.4 128.1,190.3 L128.1,192.2 Z" fill="#B8780A"><title>FY2025A Data centers: $217M</title></path>
+<text x="103.1" y="181.4" text-anchor="middle" class="v">5,845</text>
+<text x="103.1" y="338.0" text-anchor="middle" class="cat">FY2025A</text>
+<rect x="164.4" y="229.7" width="50" height="88.3" fill="#2B63A8"><title>FY2026E Utility Solutions: $4,026M</title></rect>
+<rect x="164.4" y="172.9" width="50" height="54.8" fill="#0A9480"><title>FY2026E Electrical, excluding data centers: $2,560M</title></rect>
+<path d="M164.4,170.9 L164.4,167.6 Q164.4,164.2 167.7,164.2 L211.0,164.2 Q214.4,164.2 214.4,167.6 L214.4,170.9 Z" fill="#B8780A"><title>FY2026E Data centers: $348M</title></path>
+<text x="189.4" y="157.2" text-anchor="middle" class="v">6,933</text>
+<text x="189.4" y="338.0" text-anchor="middle" class="cat">FY2026E</text>
+<rect x="250.6" y="223.4" width="50" height="94.6" fill="#2B63A8"><title>FY2027E Utility Solutions: $4,308M</title></rect>
+<rect x="250.6" y="156.9" width="50" height="64.5" fill="#0A9480"><title>FY2027E Electrical, excluding data centers: $2,998M</title></rect>
+<path d="M250.6,154.9 L250.6,149.9 Q250.6,145.9 254.6,145.9 L296.6,145.9 Q300.6,145.9 300.6,149.9 L300.6,154.9 Z" fill="#B8780A"><title>FY2027E Data centers: $452M</title></path>
+<text x="275.6" y="138.9" text-anchor="middle" class="v">7,758</text>
+<text x="275.6" y="338.0" text-anchor="middle" class="cat">FY2027E</text>
+<rect x="336.9" y="216.8" width="50" height="101.2" fill="#2B63A8"><title>FY2028E Utility Solutions: $4,609M</title></rect>
+<rect x="336.9" y="146.3" width="50" height="68.5" fill="#0A9480"><title>FY2028E Electrical, excluding data centers: $3,178M</title></rect>
+<path d="M336.9,144.3 L336.9,137.4 Q336.9,133.4 340.9,133.4 L382.9,133.4 Q386.9,133.4 386.9,137.4 L386.9,144.3 Z" fill="#B8780A"><title>FY2028E Data centers: $533M</title></path>
+<text x="361.9" y="126.4" text-anchor="middle" class="v">8,321</text>
+<text x="361.9" y="338.0" text-anchor="middle" class="cat">FY2028E</text>
+<rect x="423.1" y="210.1" width="50" height="107.9" fill="#2B63A8"><title>FY2029E Utility Solutions: $4,909M</title></rect>
+<rect x="423.1" y="136.1" width="50" height="72.0" fill="#0A9480"><title>FY2029E Electrical, excluding data centers: $3,337M</title></rect>
+<path d="M423.1,134.1 L423.1,125.8 Q423.1,121.8 427.1,121.8 L469.1,121.8 Q473.1,121.8 473.1,125.8 L473.1,134.1 Z" fill="#B8780A"><title>FY2029E Data centers: $597M</title></path>
+<text x="448.1" y="114.8" text-anchor="middle" class="v">8,843</text>
+<text x="448.1" y="338.0" text-anchor="middle" class="cat">FY2029E</text>
+<rect x="509.4" y="204.1" width="50" height="113.9" fill="#2B63A8"><title>FY2030E Utility Solutions: $5,179M</title></rect>
+<rect x="509.4" y="127.1" width="50" height="75.0" fill="#0A9480"><title>FY2030E Electrical, excluding data centers: $3,471M</title></rect>
+<path d="M509.4,125.1 L509.4,115.8 Q509.4,111.8 513.4,111.8 L555.4,111.8 Q559.4,111.8 559.4,115.8 L559.4,125.1 Z" fill="#B8780A"><title>FY2030E Data centers: $645M</title></path>
+<text x="534.4" y="104.8" text-anchor="middle" class="v">9,295</text>
+<text x="534.4" y="338.0" text-anchor="middle" class="cat">FY2030E</text>
+<rect x="595.6" y="198.4" width="50" height="119.6" fill="#2B63A8"><title>FY2031E Utility Solutions: $5,438M</title></rect>
+<rect x="595.6" y="118.3" width="50" height="78.1" fill="#0A9480"><title>FY2031E Electrical, excluding data centers: $3,610M</title></rect>
+<path d="M595.6,116.3 L595.6,106.1 Q595.6,102.1 599.6,102.1 L641.6,102.1 Q645.6,102.1 645.6,106.1 L645.6,116.3 Z" fill="#B8780A"><title>FY2031E Data centers: $684M</title></path>
+<text x="620.6" y="95.1" text-anchor="middle" class="v">9,731</text>
+<text x="620.6" y="338.0" text-anchor="middle" class="cat">FY2031E</text>
+<rect x="681.9" y="192.3" width="50" height="125.7" fill="#2B63A8"><title>FY2032E Utility Solutions: $5,710M</title></rect>
+<rect x="681.9" y="109.1" width="50" height="81.3" fill="#0A9480"><title>FY2032E Electrical, excluding data centers: $3,754M</title></rect>
+<path d="M681.9,107.1 L681.9,96.0 Q681.9,92.0 685.9,92.0 L727.9,92.0 Q731.9,92.0 731.9,96.0 L731.9,107.1 Z" fill="#B8780A"><title>FY2032E Data centers: $725M</title></path>
+<text x="706.9" y="85.0" text-anchor="middle" class="v">10,188</text>
+<text x="706.9" y="338.0" text-anchor="middle" class="cat">FY2032E</text>
+</svg>

@@ -13,10 +13,15 @@ const load = (f) => ({
   body: async () => withCharts(await f.compiledContent()),
 });
 
-// Newest first.
+// Newest first, by the latest of published or revised.
+const latest = (r) => r.updated ?? r.published ?? '';
 export const reports = Object.values(files)
   .map(load)
-  .sort((a, b) => (b.published ?? '').localeCompare(a.published ?? ''));
+  .sort((a, b) => latest(b).localeCompare(latest(a)));
+
+// Earlier versions of revised reports, in src/content/research-archive. Each has a `version` date.
+const old = import.meta.glob('../content/research-archive/*.md', { eager: true });
+export const archived = Object.values(old).map(load);
 
 // "Underweight, target $370" -> "Underweight"
 export const ratingWord = (rating) => (rating ?? '').split(',')[0].trim();

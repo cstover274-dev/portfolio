@@ -1,0 +1,48 @@
+<svg class="chart" viewBox="0 0 760 340" role="img" aria-label="Valuation football field: ranges by method against the 435 dollar share price" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Figure 1: Valuation football field</text>
+<text x="0.0" y="38.0" text-anchor="start">Value per share by method, low to high.</text>
+<line class="grid" x1="190.0" y1="52" x2="190.0" y2="280"/>
+<text x="190.0" y="298.0" text-anchor="middle">$250</text>
+<line class="grid" x1="258.8" y1="52" x2="258.8" y2="280"/>
+<text x="258.8" y="298.0" text-anchor="middle">$300</text>
+<line class="grid" x1="327.5" y1="52" x2="327.5" y2="280"/>
+<text x="327.5" y="298.0" text-anchor="middle">$350</text>
+<line class="grid" x1="396.2" y1="52" x2="396.2" y2="280"/>
+<text x="396.2" y="298.0" text-anchor="middle">$400</text>
+<line class="grid" x1="465.0" y1="52" x2="465.0" y2="280"/>
+<text x="465.0" y="298.0" text-anchor="middle">$450</text>
+<line class="grid" x1="533.8" y1="52" x2="533.8" y2="280"/>
+<text x="533.8" y="298.0" text-anchor="middle">$500</text>
+<line class="grid" x1="602.5" y1="52" x2="602.5" y2="280"/>
+<text x="602.5" y="298.0" text-anchor="middle">$550</text>
+<line class="grid" x1="671.2" y1="52" x2="671.2" y2="280"/>
+<text x="671.2" y="298.0" text-anchor="middle">$600</text>
+<line class="grid" x1="740.0" y1="52" x2="740.0" y2="280"/>
+<text x="740.0" y="298.0" text-anchor="middle">$650</text>
+<text x="180.0" y="76.0" text-anchor="end" class="cat">52-week trading range</text>
+<rect x="401.5" y="61" width="222.3" height="20" rx="4" fill="#8A929C"><title>52-week trading range: $404 to $566</title></rect>
+<text x="395.5" y="76.0" text-anchor="end" class="v halo">$404</text>
+<text x="629.8" y="76.0" text-anchor="start" class="v halo">$566</text>
+<text x="180.0" y="114.0" text-anchor="end" class="cat">Comps: EV / EBITDA</text>
+<rect x="276.4" y="99" width="413.0" height="20" rx="4" fill="#0A9480"><title>Comps: EV / EBITDA: $313 to $613</title></rect>
+<text x="270.4" y="114.0" text-anchor="end" class="v halo">$313</text>
+<text x="695.4" y="114.0" text-anchor="start" class="v halo">$613</text>
+<text x="180.0" y="152.0" text-anchor="end" class="cat">Comps: NTM P/E</text>
+<rect x="364.6" y="137" width="161.6" height="20" rx="4" fill="#0A9480"><title>Comps: NTM P/E: $377 to $495</title></rect>
+<text x="358.6" y="152.0" text-anchor="end" class="v halo">$377</text>
+<text x="532.2" y="152.0" text-anchor="start" class="v halo">$495</text>
+<text x="180.0" y="190.0" text-anchor="end" class="cat">DCF: perpetuity growth</text>
+<rect x="319.1" y="175" width="208.5" height="20" rx="4" fill="#2B63A8"><title>DCF: perpetuity growth: $344 to $496</title></rect>
+<text x="313.1" y="190.0" text-anchor="end" class="v halo">$344</text>
+<text x="533.6" y="190.0" text-anchor="start" class="v halo">$496</text>
+<text x="180.0" y="228.0" text-anchor="end" class="cat">DCF: exit multiple</text>
+<rect x="402.3" y="213" width="156.8" height="20" rx="4" fill="#2B63A8"><title>DCF: exit multiple: $404 to $518</title></rect>
+<text x="396.3" y="228.0" text-anchor="end" class="v halo">$404</text>
+<text x="565.1" y="228.0" text-anchor="start" class="v halo">$518</text>
+<text x="180.0" y="266.0" text-anchor="end" class="cat">Scenarios: bear to bull</text>
+<rect x="254.6" y="251" width="308.1" height="20" rx="4" fill="#B8780A"><title>Scenarios: bear to bull: $297 to $521</title></rect>
+<text x="248.6" y="266.0" text-anchor="end" class="v halo">$297</text>
+<text x="568.7" y="266.0" text-anchor="start" class="v halo">$521</text>
+<line x1="444.4" y1="46" x2="444.4" y2="280" stroke="#B5532E" stroke-width="2"/>
+<text x="450.4" y="316.0" text-anchor="start" class="halo">Price used in the report: $435.02</text>
+</svg>

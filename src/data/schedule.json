@@ -1,8 +1,33 @@
 {
   "note": "When the companies I cover report results. Update a date and set confirmed to true once the company announces it.",
   "upcoming": [
-    { "date": "2027-01-05", "ticker": "AIR", "company": "AAR Corp", "event": "Fiscal Q2 2027 results", "confirmed": false },
-    { "date": "2027-01-26", "ticker": "STX", "company": "Seagate Technology", "event": "Fiscal Q2 2027 results", "confirmed": false },
-    { "date": "2027-02-22", "ticker": "KTOS", "company": "Kratos Defense", "event": "Q4 and full-year 2026 results", "confirmed": false }
+    {
+      "date": "2027-01-05",
+      "ticker": "AIR",
+      "company": "AAR Corp",
+      "event": "Fiscal Q2 2027 results",
+      "confirmed": false
+    },
+    {
+      "date": "2027-01-26",
+      "ticker": "STX",
+      "company": "Seagate Technology",
+      "event": "Fiscal Q2 2027 results",
+      "confirmed": false
+    },
+    {
+      "date": "2027-02-02",
+      "ticker": "HUBB",
+      "company": "Hubbell",
+      "event": "Q4 2026 results and FY2027 guidance",
+      "confirmed": false
+    },
+    {
+      "date": "2027-02-22",
+      "ticker": "KTOS",
+      "company": "Kratos Defense",
+      "event": "Q4 and full-year 2026 results",
+      "confirmed": false
+    }
   ]
 }

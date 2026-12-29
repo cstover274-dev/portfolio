@@ -1,0 +1,42 @@
+<svg class="chart" viewBox="0 0 760 330" role="img" aria-label="Base value rises from 412 dollars at a 20 percent Electrical margin to 465 dollars at 25 percent; the price is 435 dollars" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Figure 7: Base value vs Electrical margin</text>
+<text x="0.0" y="38.0" text-anchor="start">Base blended DCF value per share at each Electrical adjusted operating margin, FY2027-32.</text>
+<line class="grid" x1="60" y1="270.0" x2="730" y2="270.0"/>
+<text x="52.0" y="274.0" text-anchor="end">$400</text>
+<line class="grid" x1="60" y1="239.4" x2="730" y2="239.4"/>
+<text x="52.0" y="243.4" text-anchor="end">$410</text>
+<line class="grid" x1="60" y1="208.9" x2="730" y2="208.9"/>
+<text x="52.0" y="212.9" text-anchor="end">$420</text>
+<line class="grid" x1="60" y1="178.3" x2="730" y2="178.3"/>
+<text x="52.0" y="182.3" text-anchor="end">$430</text>
+<line class="grid" x1="60" y1="147.7" x2="730" y2="147.7"/>
+<text x="52.0" y="151.7" text-anchor="end">$440</text>
+<line class="grid" x1="60" y1="117.1" x2="730" y2="117.1"/>
+<text x="52.0" y="121.1" text-anchor="end">$450</text>
+<line class="grid" x1="60" y1="86.6" x2="730" y2="86.6"/>
+<text x="52.0" y="90.6" text-anchor="end">$460</text>
+<line class="grid" x1="60" y1="56.0" x2="730" y2="56.0"/>
+<text x="52.0" y="60.0" text-anchor="end">$470</text>
+<path d="M90.0,233.3 L212.0,199.7 L334.0,169.1 L456.0,135.5 L578.0,101.9 L700.0,71.3" fill="none" stroke="#2B63A8" stroke-width="2.5" stroke-linejoin="round"><title>Base blended value</title></path>
+<circle cx="90.0" cy="233.3" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>20%: $412</title></circle>
+<text x="90.0" y="221.3" text-anchor="middle" class="v halo">$412</text>
+<text x="90.0" y="290.0" text-anchor="middle" class="cat">20%</text>
+<circle cx="212.0" cy="199.7" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>21%: $423</title></circle>
+<text x="212.0" y="187.7" text-anchor="middle" class="v halo">$423</text>
+<text x="212.0" y="290.0" text-anchor="middle" class="cat">21%</text>
+<circle cx="334.0" cy="169.1" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>22% (base): $433</title></circle>
+<text x="334.0" y="157.1" text-anchor="middle" class="v halo">$433</text>
+<text x="334.0" y="290.0" text-anchor="middle" class="cat">22% (base)</text>
+<circle cx="456.0" cy="135.5" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>23%: $444</title></circle>
+<text x="456.0" y="123.5" text-anchor="middle" class="v halo">$444</text>
+<text x="456.0" y="290.0" text-anchor="middle" class="cat">23%</text>
+<circle cx="578.0" cy="101.9" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>24%: $455</title></circle>
+<text x="578.0" y="89.9" text-anchor="middle" class="v halo">$455</text>
+<text x="578.0" y="290.0" text-anchor="middle" class="cat">24%</text>
+<circle cx="700.0" cy="71.3" r="4" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>25%: $465</title></circle>
+<text x="700.0" y="59.3" text-anchor="middle" class="v halo">$465</text>
+<text x="700.0" y="290.0" text-anchor="middle" class="cat">25%</text>
+<text x="395.0" y="310.0" text-anchor="middle">Electrical adjusted operating margin, FY2027-32</text>
+<line x1="60" y1="162.9" x2="730" y2="162.9" stroke="#B5532E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="66.0" y="178.9" text-anchor="start" class="halo">$435.02</text>
+</svg>

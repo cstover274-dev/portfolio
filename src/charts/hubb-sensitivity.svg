@@ -1,0 +1,38 @@
+<svg class="chart" viewBox="0 0 760 370" role="img" aria-label="Exit-multiple DCF value per share by WACC from 7.8 to 9.8 percent, for exit multiples from 11.5x to 17.5x; base 460 dollars" xmlns="http://www.w3.org/2000/svg">
+<text x="0.0" y="18.0" text-anchor="start" class="t">Figure 3: DCF sensitivity to WACC and exit multiple</text>
+<text x="0.0" y="38.0" text-anchor="start">Exit-multiple DCF value per share. Each line is one exit EV/EBITDA multiple.</text>
+<line class="grid" x1="60" y1="312.0" x2="650" y2="312.0"/>
+<text x="52.0" y="316.0" text-anchor="end">$300</text>
+<line class="grid" x1="60" y1="269.3" x2="650" y2="269.3"/>
+<text x="52.0" y="273.3" text-anchor="end">$350</text>
+<line class="grid" x1="60" y1="226.7" x2="650" y2="226.7"/>
+<text x="52.0" y="230.7" text-anchor="end">$400</text>
+<line class="grid" x1="60" y1="184.0" x2="650" y2="184.0"/>
+<text x="52.0" y="188.0" text-anchor="end">$450</text>
+<line class="grid" x1="60" y1="141.3" x2="650" y2="141.3"/>
+<text x="52.0" y="145.3" text-anchor="end">$500</text>
+<line class="grid" x1="60" y1="98.7" x2="650" y2="98.7"/>
+<text x="52.0" y="102.7" text-anchor="end">$550</text>
+<line class="grid" x1="60" y1="56.0" x2="650" y2="56.0"/>
+<text x="52.0" y="60.0" text-anchor="end">$600</text>
+<text x="60.0" y="332.0" text-anchor="middle" class="cat">7.8%</text>
+<text x="207.5" y="332.0" text-anchor="middle" class="cat">8.3%</text>
+<text x="355.0" y="332.0" text-anchor="middle" class="cat">8.8%</text>
+<text x="502.5" y="332.0" text-anchor="middle" class="cat">9.3%</text>
+<text x="650.0" y="332.0" text-anchor="middle" class="cat">9.8%</text>
+<text x="355.0" y="352.0" text-anchor="middle">WACC</text>
+<path d="M60.0,230.8 L207.5,240.6 L355.0,250.0 L502.5,259.2 L650.0,268.1" fill="none" stroke="#B9CCE6" stroke-width="2" stroke-linejoin="round"><title>11.5x exit</title></path>
+<text x="658.0" y="272.1" text-anchor="start">11.5x exit</text>
+<path d="M60.0,191.4 L207.5,202.3 L355.0,212.8 L502.5,222.9 L650.0,232.8" fill="none" stroke="#86A6D3" stroke-width="2" stroke-linejoin="round"><title>13.0x exit</title></path>
+<text x="658.0" y="236.8" text-anchor="start">13.0x exit</text>
+<path d="M60.0,152.0 L207.5,163.9 L355.0,175.5 L502.5,186.6 L650.0,197.5" fill="none" stroke="#2B63A8" stroke-width="2.5" stroke-linejoin="round"><title>14.5x (base) exit</title></path>
+<text x="658.0" y="201.5" text-anchor="start" class="v">14.5x exit (base)</text>
+<path d="M60.0,112.6 L207.5,125.6 L355.0,138.2 L502.5,150.4 L650.0,162.2" fill="none" stroke="#1F4A82" stroke-width="2" stroke-linejoin="round"><title>16.0x exit</title></path>
+<text x="658.0" y="166.2" text-anchor="start">16.0x exit</text>
+<path d="M60.0,73.2 L207.5,87.3 L355.0,100.9 L502.5,114.1 L650.0,126.9" fill="none" stroke="#14335C" stroke-width="2" stroke-linejoin="round"><title>17.5x exit</title></path>
+<text x="658.0" y="130.9" text-anchor="start">17.5x exit</text>
+<circle cx="355.0" cy="175.5" r="5" fill="#2B63A8" stroke="#fff" stroke-width="2"><title>Base: 8.8% WACC, 14.5x exit, $460</title></circle>
+<text x="363.0" y="165.5" text-anchor="start" class="v halo">$460 base</text>
+<line x1="60" y1="196.8" x2="650" y2="196.8" stroke="#B5532E" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="66.0" y="212.8" text-anchor="start" class="halo">$435.02</text>
+</svg>

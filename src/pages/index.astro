@@ -17,7 +17,7 @@ import { reports, ratingWord } from '../lib/research.js';
           <a class="report" href={href(`/research/${r.ticker.toLowerCase()}/`)}>
             <span class="report-meta">
               <span>{r.ticker} · {r.sector}</span>
-              <time datetime={r.published}>{fmtDate(r.published)}</time>
+              {r.updated ? <span>Revised <time datetime={r.updated}>{fmtDate(r.updated)}</time></span> : <time datetime={r.published}>{fmtDate(r.published)}</time>}
             </span>
             <span class="report-title">{r.name}</span>
             <span class="report-rating"><span class="tag rating">{ratingWord(r.rating)}</span> {r.rating.split(',').slice(1).join(',').trim()}</span>

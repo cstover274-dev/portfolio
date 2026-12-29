@@ -1,0 +1,18 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Report from '../../../components/Report.astro';
+import { archived, reports } from '../../../lib/research.js';
+
+// Earlier versions of a report, kept as they were published.
+export function getStaticPaths() {
+  return archived.map((w) => ({
+    params: { ticker: w.ticker.toLowerCase(), version: w.version },
+    props: { w, current: reports.find((r) => r.ticker === w.ticker) },
+  }));
+}
+
+const { w, current } = Astro.props;
+---
+<Base title={`${w.name} (${w.ticker}), ${w.version} version`} description={w.reason} section="research">
+  <Report w={w} current={current} />
+</Base>
