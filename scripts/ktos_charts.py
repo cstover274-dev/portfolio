@@ -86,54 +86,66 @@ def unbilled():
     return svg(H, 'Unbilled receivables rising from 71 days of revenue in 2023 to an estimated 95 days in 2027', '\n'.join(b))
 
 
-# Figure 5: EV/EBITDA vs kept peers ----------------------------------------
+# Figure 5: EV/EBITDA vs peers ----------------------------------------------
 def peers():
-    # Comps tab, row 19 (TIKR forward EV/EBITDA, fiscal 2027, Nov 13, 2026). Mercury is trimmed as an outlier.
-    data = [('KTOS', 21.82), ('WWD', 19.86), ('AVAV', 19.46), ('CW', 18.80), ('ATI', 18.19), ('BWXT', 17.54), ('DRS', 15.33)]
-    median = 18.495
+    # Comps tab, row 19 (TIKR forward EV/EBITDA, fiscal 2027), model version used for the Dec 16, 2026 revision.
+    # Mercury is shown but left out of the median as an outlier.
+    data = [('MRCY', 24.49), ('KTOS', 21.98), ('WWD', 20.79), ('ATI', 20.46), ('CW', 19.42), ('BWXT', 18.59), ('AVAV', 17.50), ('DRS', 16.02)]
+    kept = sorted(m for n, m in data if n not in ('KTOS', 'MRCY'))
+    median = (kept[2] + kept[3]) / 2
     H, x0, x1, top, bot = 330, 56, W - 16, 56, 280
     lo, hi = 0, 25
     sc = lambda v: top + (hi - v) / (hi - lo) * (bot - top)
-    b = [text(0, 18, 'Kratos trades above every peer I keep', 't'),
-         text(0, 38, 'EV / 2027 EBITDA. Line: peer median, 18.5x.'),
+    b = [text(0, 18, 'Kratos trades above every peer but Mercury', 't'),
+         text(0, 38, f'EV / 2027 EBITDA. Line: median of the six peers I keep, {median:.1f}x. Mercury (gray) is left out as an outlier.'),
          grid([0, 5, 10, 15, 20, 25], sc, x0, x1, lambda t: f'{t:.0f}x', zero=0)]
     gw = (x1 - x0) / len(data)
-    bw = 60
+    bw = 56
     for i, (name, m) in enumerate(data):
         x = x0 + gw * i + (gw - bw) / 2
-        b.append(bar(x, sc(0), sc(m), bw, RUST if name == 'KTOS' else BLUE, f'{name}: {m:.1f}x'))
+        color = RUST if name == 'KTOS' else GRAY if name == 'MRCY' else BLUE
+        b.append(bar(x, sc(0), sc(m), bw, color, f'{name}: {m:.1f}x'))
         b.append(text(x + bw / 2, sc(m) - 8, f'{m:.1f}x', 'v', 'middle'))
         b.append(text(x + bw / 2, bot + 22, name, 'cat', 'middle'))
     b.append(f'<line x1="{x0}" y1="{sc(median):.1f}" x2="{x1}" y2="{sc(median):.1f}" stroke="{GRAY}" stroke-width="2" stroke-dasharray="5 4"/>')
-    return svg(H, 'Forward EV to EBITDA: Kratos 21.8x against six peers from 15.3x to 19.9x, median 18.5x', '\n'.join(b))
+    return svg(H, f'Forward EV to EBITDA: Kratos 22.0x against six kept peers from 16.0x to 20.8x, median {median:.1f}x; Mercury 24.5x left out as an outlier', '\n'.join(b))
 
 
 # Figure 6: valuation range ------------------------------------------------
+PRICE, PRICE_DATE = 31.53, 'Dec 16'
+
+
 def valuation():
-    rows = [('DCF, perpetual growth', 6.30, 17.29, BLUE), ('DCF, 12x exit', 11.35, 28.42, BLUE),
-            ('Sum of the parts', 26.77, 28.57, TEAL), ('Peer multiple', 26.56, 28.41, TEAL),
-            ('Street targets', 46.0, 120.0, GRAY), ('52-week range', 31.57, 134.0, GRAY)]
+    # The report's Figure 6 (Dec 16, 2026 model).
+    rows = [('DCF, perpetual growth', 6.30, 17.39, BLUE), ('DCF, 12x exit', 11.39, 28.62, BLUE),
+            ('Sum of the parts', 27.63, 30.06, TEAL), ('Trading comps', 26.96, 29.96, TEAL),
+            ('Street targets', 45.0, 120.0, GRAY), ('52-week range', 26.60, 134.0, GRAY)]
     H, x0, x1, top = 360, 170, W - 16, 56
     lo, hi = 0, 140
     sx = lambda v: x0 + (v - lo) / (hi - lo) * (x1 - x0)
     rh = 40
     bot = top + rh * len(rows)
     b = [text(0, 18, 'Every method I trust sits below the price', 't'),
-         text(0, 38, 'Value per share by method, bear to bull. Line: $33.91 on Nov 13.')]
+         text(0, 38, f'Value per share by method, bear to bull. Line: ${PRICE:.2f} on {PRICE_DATE}.')]
     for t in range(0, 141, 20):
         b.append(f'<line class="grid" x1="{sx(t):.1f}" y1="{top}" x2="{sx(t):.1f}" y2="{bot}"/>')
         b.append(text(sx(t), bot + 18, f'${t}', anchor='middle'))
-    b.append(f'<line x1="{sx(33.91):.1f}" y1="{top - 6}" x2="{sx(33.91):.1f}" y2="{bot}" stroke="{RUST}" stroke-width="2"/>')
+    b.append(f'<line x1="{sx(PRICE):.1f}" y1="{top - 6}" x2="{sx(PRICE):.1f}" y2="{bot}" stroke="{RUST}" stroke-width="2"/>')
     for i, (name, a, z, color) in enumerate(rows):
         y = top + rh * i + 10
         b.append(text(x0 - 10, y + 15, name, 'cat', 'end'))
+        if a == z:   # a single value: a dot
+            b.append(f'<circle cx="{sx(a):.1f}" cy="{y + 10}" r="6" fill="{color}"><title>{name}: ${a:.2f}</title></circle>')
+            b.append(text(sx(a) + 12, y + 15, f'${a:.2f}', 'v halo'))
+            continue
         b.append(f'<rect x="{sx(a):.1f}" y="{y}" width="{max(sx(z) - sx(a), 3):.1f}" height="20" rx="3" fill="{color}"><title>{name}: ${a:.2f} to ${z:.2f}</title></rect>')
-        lbl = f'${a:.0f} to ${z:.0f}' if z > 40 else f'${a:.2f} to ${z:.2f}'
+        fmt = lambda v: f'${v:.0f}' if v > 40 else f'${v:.2f}'
+        lbl = f'{fmt(a)} to {fmt(z)}'
         if z > 125:   # no room on the right: label goes before the bar
             b.append(text(sx(a) - 8, y + 15, lbl, 'v halo', 'end'))
         else:
             b.append(text(sx(z) + 8, y + 15, lbl, 'v halo'))
-    return svg(H, 'Value ranges by method against the 33.91 dollar share price', '\n'.join(b))
+    return svg(H, f'Value ranges by method against the {PRICE} dollar share price on {PRICE_DATE}', '\n'.join(b))
 
 
 if __name__ == '__main__':

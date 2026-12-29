@@ -32,3 +32,13 @@ log:
 ---
 
 The report text follows, in Markdown. A line like [[chart:hubb-margins]] places a chart from src/charts.
+
+
+REVISING A PUBLISHED REPORT
+1. Move the current file to src/content/research-archive/ and rename it with its
+   publish date, e.g. ktos-2026-11-17.md. Add  version: "2026-11-17"  to its settings.
+   If its charts change in the revision, copy the old SVGs with the same date suffix
+   and point the archived file at those copies.
+2. Write the new file in src/content/research/ with  updated: "YYYY-MM-DD"  and a
+   versions: list that links to the archived copy.
+3. Add a log entry that says what changed (rating, value, research date).
